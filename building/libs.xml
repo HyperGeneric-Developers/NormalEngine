@@ -16,7 +16,7 @@
 		<git name="hscript-improved" url="https://github.com/CodenameCrew/hscript-improved" ref="codename-dev" />
 		<git name="hxdiscord_rpc" url="https://github.com/CodenameCrew/cne-hxdiscord_rpc" ref="old" skipDeps="true" />
 		<lib name="funkin-modchart" skipDeps="true" />
-		<git name="hxvlc" url="https://github.com/FNF-PSX-Edition/hxvlc-psx" skipDeps="true" />
+		<git name="hxvlc" url="https://github.com/HyperGeneric-Developers/normal-hxvlc" skipDeps="true" />
 
 		<!-- <lib name="dox" /> -->
 		<lib name="markdown" />

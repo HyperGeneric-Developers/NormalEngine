@@ -5,8 +5,8 @@
 
 		<!-- Hxcpp, OpenFL & Lime (Required for Flixel) -->
 		<git name="hxcpp" url="https://github.com/CodenameCrew/cne-hxcpp"/>
-		<gir name="openfl" url="https://github.com/HyperGeneric-Developers/normal-openfl"/>
-		<git name="lime" url="https://github.com/HyperGeneric-Developers/normal-lime"/>
+		<lib name="openfl" version="9.5.2"/>
+		<lib name="lime" version="8.3.2"/>
 
 		<!-- Flixel -->
 		<git name="flixel" url="https://github.com/HyperGeneric-Developers/normal-flixel" />
